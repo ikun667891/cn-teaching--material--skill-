@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 生成的示例输出
+out/
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
